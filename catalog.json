@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-11T11:52:47Z",
+  "updated": "2026-12-01T22:38:00Z",
   "default_codename": "bluejay",
   "default_initial_sdk": "32",
   "tablet_codename": "tangorpro",
@@ -112,58 +112,6 @@
     "yogi": "37"
   },
   "profiles": [
-    {
-      "codename": "kodiak",
-      "model": "Pixel 11 Pro XL",
-      "brand": "google",
-      "device": "kodiak",
-      "product": "kodiak_beta",
-      "fingerprint": "google/kodiak_beta/kodiak:CANARY/ZP11.261016.008/16754936:user/release-keys",
-      "buildId": "ZP11.261016.008",
-      "securityPatch": "2026-11-05",
-      "releaseDate": "2026-11-04",
-      "isCanary": true,
-      "initialSdk": "37"
-    },
-    {
-      "codename": "grizzly",
-      "model": "Pixel 11 Pro",
-      "brand": "google",
-      "device": "grizzly",
-      "product": "grizzly_beta",
-      "fingerprint": "google/grizzly_beta/grizzly:CANARY/ZP11.261016.008/16754936:user/release-keys",
-      "buildId": "ZP11.261016.008",
-      "securityPatch": "2026-11-05",
-      "releaseDate": "2026-11-04",
-      "isCanary": true,
-      "initialSdk": "37"
-    },
-    {
-      "codename": "yogi",
-      "model": "Pixel 11 Pro Fold",
-      "brand": "google",
-      "device": "yogi",
-      "product": "yogi_beta",
-      "fingerprint": "google/yogi_beta/yogi:CANARY/ZP11.261016.008/16754936:user/release-keys",
-      "buildId": "ZP11.261016.008",
-      "securityPatch": "2026-11-05",
-      "releaseDate": "2026-11-04",
-      "isCanary": true,
-      "initialSdk": "37"
-    },
-    {
-      "codename": "cubs",
-      "model": "Pixel 11",
-      "brand": "google",
-      "device": "cubs",
-      "product": "cubs_beta",
-      "fingerprint": "google/cubs_beta/cubs:CANARY/ZP11.261016.008/16754936:user/release-keys",
-      "buildId": "ZP11.261016.008",
-      "securityPatch": "2026-11-05",
-      "releaseDate": "2026-11-04",
-      "isCanary": true,
-      "initialSdk": "37"
-    },
     {
       "codename": "mustang",
       "model": "Pixel 10 Pro XL",
@@ -397,6 +345,32 @@
       "releaseDate": "2026-11-04",
       "isCanary": true,
       "initialSdk": "33"
+    },
+    {
+      "codename": "raven",
+      "model": "Pixel 6 Pro",
+      "brand": "google",
+      "device": "raven",
+      "product": "raven_beta",
+      "fingerprint": "google/raven_beta/raven:CANARY/ZP11.260717.006/16004061:user/release-keys",
+      "buildId": "ZP11.260717.006",
+      "securityPatch": "2026-08-05",
+      "releaseDate": "2026-08-06",
+      "isCanary": true,
+      "initialSdk": "31"
+    },
+    {
+      "codename": "oriole",
+      "model": "Pixel 6",
+      "brand": "google",
+      "device": "oriole",
+      "product": "oriole_beta",
+      "fingerprint": "google/oriole_beta/oriole:CANARY/ZP11.260717.006/16004061:user/release-keys",
+      "buildId": "ZP11.260717.006",
+      "securityPatch": "2026-08-05",
+      "releaseDate": "2026-08-06",
+      "isCanary": true,
+      "initialSdk": "31"
     },
     {
       "codename": "bluejay",
